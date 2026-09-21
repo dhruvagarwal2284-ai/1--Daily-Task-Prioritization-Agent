@@ -1,0 +1,14 @@
+title,description,deadline,effort,impact,blocked,tags
+Send proposal to client,Finalize and email proposal,2026-09-21,25m,high,no,work
+Pay electricity bill,Online payment,2026-09-21,10m,medium,no,personal
+Book dentist appointment,Call dentist office,,10m,low,no,personal
+Prepare meeting agenda,Outline topics and decisions,2026-09-21,30m,high,no,work
+Fix login bug,Reproduce and patch issue,2026-09-21,L,high,no,work
+Wait for design assets,Need final banner files,2026-09-21,15m,high,yes,work
+Clean downloads folder,Organize files,,S,low,no,personal
+
+
+//deadline can be blank if none
+//effort accepts 10m|25m|S|M|L
+//impact is low|medium|high
+//blocked is yes|no 
